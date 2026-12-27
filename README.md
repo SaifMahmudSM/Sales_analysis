@@ -568,8 +568,6 @@ This project strengthened practical skills in:
 - Translating business questions into SQL queries.
 - Aggregating and filtering transactional data.
 - Applying conditional aggregation with `CASE`.
-- Building ranked and paginated result sets.
-- Using subqueries, CTEs, and window functions.
 - Interpreting query results as business insights.
 
 ## Project Presentation
