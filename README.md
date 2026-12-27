@@ -1,5 +1,3 @@
-# Sales_analysis
-From Raw Transactions to Business Insights  An end-to-end SQL analysis project using 650,000 rows of synthetic retail transaction data to solve 40 practical business questions using MySQL.  The project focuses on extracting meaningful business insights through SQL queries, aggregation, conditional logic, and advanced analytical techniques.
 # SQL Sales Analysis | MySQL Portfolio Project
 
 ## From Raw Transactions to Business Insights
@@ -14,7 +12,7 @@ An end-to-end MySQL sales analysis project using **650,000 rows of synthetic ret
 - **Table:** `transactions`
 - **Dataset size:** 650,000 rows (synthetic)
 - **Business questions solved:** 40
-- **Main SQL topics:** Aggregation, `GROUP BY`, `HAVING`, `LIMIT`, `OFFSET`, `CASE`, subqueries, CTEs, and window functions.
+- **Main SQL topics:** Aggregation, `GROUP BY`, `HAVING`, `LIMIT`, `OFFSET`, `CASE`.
 
 ## Dataset Dictionary
 
@@ -39,7 +37,7 @@ An end-to-end MySQL sales analysis project using **650,000 rows of synthetic ret
 
 All questions and SQL solutions from the 40-query analysis are documented below. Run them against the `transactions` table.
 
-### Section 1 — Aggregation & GROUP BY (Q1–Q9)
+### Section 1 : Aggregation & GROUP BY (Q1–Q9)
 
 #### Q1. Find the total sales for each category.
 
